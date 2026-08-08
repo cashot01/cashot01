@@ -280,28 +280,6 @@ Sistema desenvolvido em Python para gerenciamento de cursos e matrículas.
 
 ---
 
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=cashot01&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cashot01&layout=compact&langs_count=8&theme=tokyonight"/>
-
-</div>
-
----
-
-# 📈 Contribuições
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cashot01&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
 # 🤝 Vamos conversar?
 
 Estou aberto a oportunidades, projetos e conexões na área de tecnologia.
